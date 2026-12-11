@@ -7,7 +7,7 @@ The website of Bengin Studios: a static site with no build step, made for Vercel
 - `press.html`: press kit (fact sheet, quotable descriptions, logos, colours)
 - `contact.html`: contact channels and a form that opens the visitor's own email app
 - `privacy.html`, `404.html`
-- `assets/`: styles, scripts, self-hosted fonts (SIL Open Font License) and images
+- `assets/`: styles, scripts, self-hosted fonts (Inter, Inter Tight, Instrument Serif, Geist Mono; SIL Open Font License) and images
 - `vercel.json`: clean URLs (`/press`, `/contact`) and security headers
 
 The header and footer are repeated in every page: change them in all five files.

@@ -34,7 +34,7 @@
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     const deep = canvas.dataset.drift === 'deep';
-    const tints = deep ? ['98,228,255', '25,199,179', '190,235,255', '244,215,168'] : ['190,225,255', '98,228,255', '244,215,168'];
+    const tints = deep ? ['255,74,28', '255,138,92', '239,232,218', '239,232,218'] : ['190,225,255', '98,228,255', '244,215,168'];
     let w = 0, h = 0, motes = [], lures = [], raf = 0, seen = false, last = 0;
     const rand = (a, b) => a + Math.random() * (b - a);
     const size = () => {
