@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://benginstudios.com/sitemap.xml
