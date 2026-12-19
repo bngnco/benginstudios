@@ -2,15 +2,22 @@
 
 The website of Bengin Studios: a static site with no build step, made for Vercel's free plan.
 
-## Pages
-- `index.html`: home (hero, projects, studio, craft, call to action)
-- `press.html`: press kit (fact sheet, quotable descriptions, logos, colours)
-- `contact.html`: contact channels and a form that opens the visitor's own email app
+## What is here
+- `index.html`: the landing (opening film with the logo, the studio, the unannounced project behind glass, how we work, contact)
 - `privacy.html`, `404.html`
-- `assets/`: styles, scripts, self-hosted fonts (Inter, Inter Tight, Instrument Serif, Geist Mono; SIL Open Font License) and images
-- `vercel.json`: clean URLs (`/press`, `/contact`) and security headers
+- `splash.html`: the logo film on its own, for a game's opening screen or a recording
+- `assets/brand/`: the wordmark and the emblem as SVG (hand-drawn letters; the "I" is a shaft of light)
+- `assets/media/`: the two background films and their stills
+- `assets/fonts/`: Geist and Geist Mono (SIL Open Font License), served from this domain
+- `vercel.json`: clean URLs and security headers
 
-The header and footer are repeated in every page: change them in all five files.
+The header and the footer are repeated in every page: change them in all of them.
+
+## The unannounced game
+It is shown only as "Project" with its title withheld, behind mist. `assets/media/veil.mp4` is blurred in the file itself, so no clear frame can be taken from it, and it is not the game's own art.
+
+## Generated media
+`hero.*` and `veil.*` were made with fal.ai on 19 December 2026: stills with `fal-ai/nano-banana-pro` (16:9, 2K), motion with `fal-ai/kling-video/v2.5-turbo/pro/image-to-video` (10 s), then cropped, looped forward and back and encoded with ffmpeg. The prompts named no studio, game or person.
 
 ## Preview on your own machine
 ```
@@ -22,8 +29,7 @@ npx serve .
 2. Framework preset: **Other**. Leave the build command and the output directory empty.
 3. Deploy, then add `benginstudios.com` under Settings → Domains and follow the DNS steps shown there.
 
-## Things to confirm before going live
-- The email addresses `hello@benginstudios.com` and `press@benginstudios.com` are used throughout: create the mailboxes or replace the addresses.
-- "Est. 2023" and "since 2023" appear on the home page, the press kit and the footer.
-- The game is shown only under the working title **Project Hadal**; its real title, logo and art are deliberately absent.
-- After changing `assets/css/site.css` or `assets/js/site.js`, raise the `?v=` number in the pages so browsers fetch the new file.
+## To confirm before going live
+- The addresses `hello@benginstudios.com` and `press@benginstudios.com`: create the mailboxes or replace them.
+- "Est. 2023" on the landing and in the footer.
+- After changing `assets/css/site.css` or `assets/js/site.js`, raise the `?v=` number in the pages.
