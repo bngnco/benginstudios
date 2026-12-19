@@ -38,6 +38,24 @@
     }, { passive: true });
   }
 
+  // Cards are lit from where the pointer is; a soft light follows it down the page.
+  document.querySelectorAll('[data-spot]').forEach((grid) => {
+    grid.addEventListener('pointermove', (e) => {
+      for (const card of grid.children) {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--sx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--sy', `${e.clientY - r.top}px`);
+      }
+    }, { passive: true });
+  });
+  const glow = document.getElementById('glow');
+  if (glow && matchMedia('(hover: hover)').matches && !reduce) {
+    addEventListener('pointermove', (e) => {
+      glow.classList.add('is-on');
+      glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+    }, { passive: true });
+  }
+
   // Motes drifting up through the light of the opening.
   const canvas = document.getElementById('motes');
   if (canvas && !reduce) {
