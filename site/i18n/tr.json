@@ -1,0 +1,35 @@
+{
+  "lang": "tr", "other": "en", "otherName": "English", "otherShort": "EN",
+  "title": "Bengin Studios | Bağımsız oyun stüdyosu",
+  "description": "Bengin Studios bağımsız bir oyun stüdyosudur. PC ve iOS için yaşayan dünyalar kuruyoruz. İlk dünyamız yapımda.",
+  "skip": "İçeriğe geç", "home": "Bengin Studios, ana sayfa", "menu": "Menü", "close": "Kapat",
+  "nav": { "studio": "Stüdyo", "world": "İlk dünyamız", "craft": "Nasıl çalışıyoruz", "press": "Basın", "contact": "İletişim" },
+  "hero": { "lines": ["Derin", "oyunlar", "yapıyoruz."], "sub": "PC ve iOS için yaşayan dünyalar kuran bağımsız bir stüdyo.", "film": "Logo filmini izleyin", "pause": "Filmi durdur", "play": "Filmi oynat", "alt": "Deniz tabanında, B harfi biçiminde yarık bir siyah bazalt blok. Yarıktan ışık vuruyor, yanında küçük bir denizaltı duruyor." },
+  "studio": { "say": "Yaşayan dünyalar kuruyoruz: kendi havası, kendi kuralları ve kendi sakinleri olan yerler.", "text": "Önce elde hissedilsinler, sonra anlaşılsınlar diye yapılıyorlar. Acele etmeden ve bilerek çalışıyoruz: her seferinde tek bir dünya, ona gereken yıllarla.", "facts": [["Kuruluş", "2023"], ["Yapı", "Bağımsız"], ["Platformlar", "PC ve iOS"], ["Yapımda", "Tek dünya"]] },
+  "world": { "title": ["Aşağıda", "bir şey", "kımıldıyor."], "text": "İlk dünyamızın bir adı, bir yüzü ve çok suyu var. Hiçbiri henüz gösterilmeye hazır değil. O güne kadar size bir lamba bırakıyoruz.", "facts": [["Durum", "Yapımda"], ["Platformlar", "PC ve iOS"], ["Tanıtım", "Hazır olduğunda"]], "hint": "Lambayı gezdirin", "alt": "Lambanın ışığında, bütünü görülemeyecek kadar büyük bir hayvanın yaralı derisi ve sakin, koyu kehribar gözü." },
+  "craft": [
+    { "title": ["Nefes alan", "dünyalar"], "text": "Işık, su, hava ve içindeki canlılar tek bir sistemdir. Hiçbir şey olmazken bile canlı hissettirmeyen bir yer, bitmemiş demektir.", "alt": "Güçlü bir akıntı dev kelp ormanını eğiyor; kum, küçük sarı denizaltının yanından deniz tabanı boyunca savruluyor." },
+    { "title": ["Hareket", "karakterdir"], "text": "Bir şeyin nasıl hareket ettiği, kim olduğunu söyler. Ağırlığı, dönüşü ve zamanlamayı, kumanda unutulup geriye yalnız canlı kalana dek ayarlarız.", "alt": "Binlerce gümüş balık, denizaltının çevresinde tek beden gibi dönüyor." },
+    { "title": ["Karede", "sinema"], "text": "Her ekran bir kompozisyondur: göz nereye düşer, karanlık neyi saklar, müzik nefesini ne zaman tutar.", "alt": "Aşağıdan bakışta dev bir hayvan denizaltının üzerinden süzülüyor ve yüzeyin ışığını kapatıyor." }
+  ],
+  "pledge": { "lines": ["Şans kutusu yok.", "Parayla güç yok.", "Enerji sayacı yok."], "text": "Adil tasarım. İyi oynayan kazanır; size kendi sabrınızı asla geri satmayız." },
+  "contact": { "title": "Bize yazın.", "rows": [["Genel ve ortaklıklar", "hello"], ["Basın ve içerik üreticileri", "press"]], "kit": "Basın kitini açın" },
+  "foot": { "art": "Bu sitedeki resimler stüdyo çalışmasıdır, oyun görüntüsü değildir.", "privacy": "Gizlilik", "press": "Basın kiti", "film": "Logo filmi", "rights": "Tüm hakları saklıdır.", "social": "{n} üzerinde Bengin Studios" },
+  "press": {
+    "title": "Basın | Bengin Studios", "description": "Bengin Studios'un künyesi, metinleri, logoları, resimleri ve logo filmi.",
+    "h1": "Basın", "intro": "Stüdyo hakkında yazarken serbestçe kullanabileceğiniz bilgiler, metinler, logolar ve resimler.", "all": "Hepsini indirin", "ask": "Söyleşi ve sorular için",
+    "sheet": "Künye", "facts": [["Stüdyo", "Bengin Studios"], ["Kuruluş", "2023"], ["Yapı", "Bağımsız"], ["Platformlar", "PC ve iOS"], ["Yapımda", "Henüz duyurulmamış bir oyun"], ["Web sitesi", "benginstudios.com"], ["Basın", "press@benginstudios.com"], ["Hesap adı", "@benginstudios"]],
+    "about": "Stüdyo hakkında", "short": "Bengin Studios, 2023'te kurulan bağımsız bir oyun stüdyosudur. PC ve iOS için yaşayan dünyalar kurar. İlk oyunu yapım aşamasındadır.", "long": "Bengin Studios, 2023'te kurulan bağımsız bir oyun stüdyosudur. Yaşayan dünyalar kurar: kendi havası, kendi kuralları ve kendi sakinleri olan, anlaşılmadan önce elde hissedilen yerler. Stüdyo her seferinde tek bir dünya üzerinde çalışır. İlk oyunu PC ve iOS için yapım aşamasındadır ve henüz duyurulmamıştır. Bengin Studios oyunlarını şans kutusu, parayla alınan güç ve enerji sayacı olmadan yapar.",
+    "inOne": "Bir nefeste", "inFull": "Uzun hâli", "copy": "Kopyala", "copied": "Kopyalandı",
+    "logos": "Logo", "logoText": "Amblem, bir ışık huzmesinin yardığı B harfidir. Aynı huzme, isimdeki I harfi olarak geri döner. Lütfen bütün bırakın: esnetmeyin, çerçevelemeyin, rengini değiştirmeyin ve çevresinde bir huzme boyu boşluk bırakın.", "names": { "line": "Yatay", "stack": "İki satır", "crest": "Dikey", "mark": "Amblem" },
+    "colours": "Renkler", "colourNames": ["Mürekkep", "Kâğıt", "İşaret"], "type": "Yazı tipi: Archivo, Omnibus-Type (SIL Open Font License).",
+    "stills": "Resimler", "stillsText": "Stüdyo çalışması, oyun görüntüsü değil. 2752 × 1536 piksel.", "stillNames": ["Yarık", "Göz", "Akıntı", "Sürü", "Dev"],
+    "film": "Logo filmi", "filmText": "Oyunlarımızın önünde duran açılış: 6 saniye, 2560 × 1440, saniyede 60 kare.", "filmGet": "Filmi indirin", "get": "İndir"
+  },
+  "privacy": {
+    "title": "Gizlilik | Bengin Studios", "description": "Bu sitenin verilerle ne yaptığı: neredeyse hiçbir şey.", "h1": "Gizlilik", "date": "Son güncelleme: Aralık 2026",
+    "parts": [["Kısaca", "Bu site çerez bırakmaz, analiz aracı kullanmaz ve başka şirketlerden hiçbir şey yüklemez. Kim olduğunuzu bilmiyoruz, öğrenmeye de çalışmıyoruz."], ["Tarayıcının aklında tuttuğu", "Sekme açık kaldığı sürece tarayıcınız ana sayfanın açılışını gördüğünüzü hatırlar; böylece onu iki kez izlemezsiniz. Bu not cihazınızda kalır, sekmeyi kapattığınızda silinir."], ["Sunucunun gördüğü", "Siteyi Vercel sunar. Her web sitesinde olduğu gibi, sayfayı gönderebilmek ve hizmeti güvende tutmak için sunucuları IP adresinizi, istediğiniz sayfayı ve tarayıcınızın türünü alır."], ["Bize yazdığınızda", "Bize e-posta gönderirseniz adresinizi ve mesajınızı yalnız size yanıt vermek için kullanırız. Yazışmanın silinmesini istediğiniz an isteyebilirsiniz."], ["İletişim", "hello@benginstudios.com"]]
+  },
+  "lost": { "title": "Sayfa bulunamadı | Bengin Studios", "h1": ["Burada", "bir şey yok."], "text": "Bu sayfa hiç olmamış ya da batmış.", "back": "Yüzeye dönün" },
+  "filmPage": { "title": "Logo filmi | Bengin Studios", "description": "Bengin Studios oyunlarının önünde duran açılış.", "again": "Yeniden oynat", "sound": "Sesle oynat", "mute": "Sesi kapat" }
+}

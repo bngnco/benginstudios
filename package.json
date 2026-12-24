@@ -1,0 +1,9 @@
+{
+  "name": "benginstudios.com",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs && node tools/serve.mjs"
+  }
+}

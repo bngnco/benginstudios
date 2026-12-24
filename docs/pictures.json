@@ -1,0 +1,58 @@
+[
+ {
+  "name": "hero, wide",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "date": "2026-12-24",
+  "cost_usd": 0.15,
+  "request": "01a2a5b5-6019-7562-997e-4e232adc5de0",
+  "prompt": "Image 1 is a photorealistic film still in portrait format. Image 2 is a layout. Make the SAME scene, the same rock, the same light and the same mood as image 1 as a very wide cinematic landscape frame, with the monolith placed and shaped EXACTLY as in the layout of image 2: right of the centre, a tall pillar on its left side, then a narrow cleft that is thin at the top and wider at the bottom, then a solid body with a perfectly smooth outline of two rounded bulges on its right side, the lower one slightly larger, flat bottom standing on the sea floor. Strong backlight: the sun hangs behind the rock high above the cleft, the light bursts through the cleft toward the camera and lays one long bright path over the rippled silt, while the two halves of the rock throw long dark shadows forward. The rock itself is almost black with fine vertical striations and a delicate cold rim light. Tiny research submersible with two warm orange lamps low on the left, far away from the rock, only a few metres long, giving enormous scale. Marine snow at different distances, soft haze, deep teal to near-black water, very dark corners, a large calm dark empty area over the whole left third. Shot on ARRI Alexa 65, anamorphic, high dynamic range, fine film grain. No lens flare, no text, no letters, no people, no fish, no coral."
+ },
+ {
+  "name": "hero, tall",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "date": "2026-12-24",
+  "cost_usd": 0.15,
+  "request": "01a2a5b4-9d6b-78b3-a9ea-d9266d038244",
+  "prompt": "Turn this layout into a photorealistic cinematic film still, shot on ARRI Alexa 65 with an anamorphic lens. A colossal monolith of black basalt, about three hundred metres tall, stands on the floor of the deep ocean. Keep its silhouette EXACTLY as in the layout, same position, same size, same proportions: a tall pillar on the left, then a narrow cleft that is thin at the top and wider at the bottom, then a solid body with two rounded bulges on its right side, the lower one slightly larger. The monolith is real rock: faint vertical striations, chipped edges, thin silt on its ledges, tiny coral and sponge growth near the base, a delicate rim light along its edges. Pale sunlight falls from the far surface behind it and pours through the cleft toward the camera as thick volumetric rays, spilling a long bright path over the rippled silt of the sea floor. A tiny yellow-orange research submersible, only a few metres long, hovers low in front of the left foot of the monolith with two small warm lamps, giving the enormous scale. Marine snow floats in the beams at different distances, soft haze, deep teal to near-black water, very dark corners, calm dark water above and below the monolith for text. Restrained, realistic, high dynamic range, fine film grain, no lens flare, no text, no letters, no logo, no people, no fish."
+ },
+ {
+  "name": "eye",
+  "model": "fal-ai/nano-banana-pro",
+  "date": "2026-12-24",
+  "cost_usd": 0.15,
+  "request": "01a2a5b7-6caf-7e22-89a0-1d28520656f1",
+  "prompt": "Photorealistic cinematic film still, extreme wide anamorphic frame, deep under the ocean. The whole frame is filled by the side of the head of one gigantic, ancient sea creature that is far too large to be seen whole: dark slate-grey wrinkled skin with old pale scars, a few barnacles and fine silt lying in its folds. Right of the centre is its single colossal eye, half open and calm, wet, with a dark amber iris and a horizontal pupil, looking straight at the viewer, folds of heavy skin around it. The skin runs out of the frame on every side, so that at first it could be taken for a cliff. Even, soft, cold light from the front shows every wrinkle and scar clearly across the whole frame, only slightly darker toward the far edges. Fine marine snow. Realistic like a nature documentary shot on ARRI Alexa 65, extremely detailed skin, no fantasy glow, no teeth, no text, no people, no other animals."
+ },
+ {
+  "name": "submersible",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "date": "2026-12-24",
+  "cost_usd": 0.15,
+  "request": "01a2a5b7-6d28-7ed3-8782-6d766253f83d",
+  "prompt": "Image 1 shows a tiny deep-sea research submersible far away. Show exactly this kind of submersible large and in full detail, as a clean product photograph: a compact yellow-orange two-person research submersible with a big round acrylic front dome, dark metal frame, thrusters, skids, a small manipulator arm and two warm lamps at the front that are switched on. Strict side view, facing RIGHT, the whole vehicle in the frame with a wide margin on all sides, on a perfectly flat, evenly lit plain mid-grey background (#808080), no shadow on the background, no floor, no water, no glow around the lamps, no text, no logo, no lettering, no numbers."
+ },
+ {
+  "name": "weather",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "date": "2026-12-24",
+  "cost_usd": 0.15,
+  "request": "01a2a5cb-1ff7-71f2-8f31-3ebe4eb41571",
+  "prompt": "The weather of the deep: a strong current sweeps like a storm wind from left to right through a forest of giant kelp as tall as a cathedral. The long blades all bend and stream in the same direction, sand blows in low sheets over the dunes of the sea floor, broken shafts of sunlight fall through the moving canopy. The submersible, tiny, near the floor right of the centre, leans into the current with its lamps on. Dark, calm water in the left quarter of the frame. Photorealistic cinematic film still, extreme wide anamorphic frame, natural underwater light, deep teal and slate colours with warm orange only in the lamps of the submersible. Same film as the second reference picture: same water, same light, same grade. The small yellow research submersible is exactly the one from the first reference picture, seen small in the frame. Shot on ARRI Alexa 65, fine marine snow, real physics of light and water, extremely detailed, no text, no logo, no people outside the submersible, no fantasy glow."
+ },
+ {
+  "name": "shoal",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "date": "2026-12-24",
+  "cost_usd": 0.15,
+  "request": "01a2a5cb-1fea-7910-9d9c-24a93c064020",
+  "prompt": "Tens of thousands of silver fish turn as one single body: a gigantic, dense, swirling shoal bends like a wave around the submersible, which hovers right of the centre inside the open eye of the swirl, its orange lamps lighting the nearest silver flanks; farther fish fade into the teal haze. Every fish is sharp and natural, all follow the same flowing curve. The left quarter of the frame is dark open water. Photorealistic cinematic film still, extreme wide anamorphic frame, natural underwater light, deep teal and slate colours with warm orange only in the lamps of the submersible. Same film as the second reference picture: same water, same light, same grade. The small yellow research submersible is exactly the one from the first reference picture, seen small in the frame. Shot on ARRI Alexa 65, fine marine snow, real physics of light and water, extremely detailed, no text, no logo, no people outside the submersible, no fantasy glow."
+ },
+ {
+  "name": "giant",
+  "model": "fal-ai/nano-banana-pro/edit",
+  "date": "2026-12-24",
+  "cost_usd": 0.15,
+  "request": "01a2a5cb-1ff9-7e51-acbe-c99f11469099",
+  "prompt": "Seen from the sea floor looking up at a low angle: the immense dark silhouette of one unknown giant animal, longer than the frame, glides over the submersible and covers the light of the surface; bright rim light and shafts of sun break around the edge of its huge fin and body. The submersible hovers tiny below it right of the centre, its lamps pointing up at the pale, scarred belly. Overwhelming difference of scale, silence, awe. The left quarter of the frame is darker open water. Photorealistic cinematic film still, extreme wide anamorphic frame, natural underwater light, deep teal and slate colours with warm orange only in the lamps of the submersible. Same film as the second reference picture: same water, same light, same grade. The small yellow research submersible is exactly the one from the first reference picture, seen small in the frame. Shot on ARRI Alexa 65, fine marine snow, real physics of light and water, extremely detailed, no text, no logo, no people outside the submersible, no fantasy glow."
+ }
+]

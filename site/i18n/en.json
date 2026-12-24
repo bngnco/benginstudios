@@ -1,0 +1,35 @@
+{
+  "lang": "en", "other": "tr", "otherName": "Türkçe", "otherShort": "TR",
+  "title": "Bengin Studios | Independent game studio",
+  "description": "Bengin Studios is an independent game studio. We build living worlds for PC and iOS. Our first world is in production.",
+  "skip": "Skip to content", "home": "Bengin Studios, home page", "menu": "Menu", "close": "Close",
+  "nav": { "studio": "Studio", "world": "First world", "craft": "How we work", "press": "Press", "contact": "Contact" },
+  "hero": { "lines": ["We make", "deep", "games."], "sub": "An independent studio building living worlds for PC and iOS.", "film": "Watch the logo film", "pause": "Pause the film", "play": "Play the film", "alt": "A cleft block of black basalt in the shape of the letter B stands on the sea floor. Light falls through the cleft; a small submersible hovers beside it." },
+  "studio": { "say": "We build living worlds: places with their own weather, their own rules and their own inhabitants.", "text": "They are made to be felt in the hands before they are understood. We work slowly and on purpose, one world at a time, given the years it takes.", "facts": [["Founded", "2023"], ["Ownership", "Independent"], ["Platforms", "PC and iOS"], ["In production", "One world"]] },
+  "world": { "title": ["Something", "is moving", "down there."], "text": "Our first world has a name, a face and a great deal of water. None of it is ready to be seen. Until it is, here is a lamp.", "facts": [["Status", "In production"], ["Platforms", "PC and iOS"], ["Reveal", "When it is ready"]], "hint": "Steer the lamp", "alt": "In the light of the lamp: the scarred skin and the calm, dark amber eye of an animal too large to be seen whole." },
+  "craft": [
+    { "title": ["Worlds", "that breathe"], "text": "Light, water, weather and the creatures in them are one system. If a place does not feel alive when nothing is happening, it is not finished.", "alt": "A strong current bends a forest of giant kelp; sand blows over the sea floor past a small yellow submersible." },
+    { "title": ["Motion", "is character"], "text": "How a thing moves says who it is. We tune weight, turn and timing until the controls disappear and only the creature is left.", "alt": "Thousands of silver fish turn as one body around the submersible." },
+    { "title": ["Cinema", "in the frame"], "text": "Every screen is composed: where the eye lands, what the dark hides, when the music holds its breath.", "alt": "Seen from below, a giant animal glides over the submersible and covers the light of the surface." }
+  ],
+  "pledge": { "lines": ["No loot boxes.", "No bought strength.", "No energy timers."], "text": "Fair by design. You win by playing well, and we will never sell your own patience back to you." },
+  "contact": { "title": "Write to us.", "rows": [["General and partners", "hello"], ["Press and creators", "press"]], "kit": "Open the press kit" },
+  "foot": { "art": "The pictures on this site are studio artwork, not game footage.", "privacy": "Privacy", "press": "Press kit", "film": "Logo film", "rights": "All rights reserved.", "social": "Bengin Studios on {n}" },
+  "press": {
+    "title": "Press | Bengin Studios", "description": "Fact sheet, texts, logos, pictures and the logo film of Bengin Studios.",
+    "h1": "Press", "intro": "Facts, texts, logos and pictures, free to use when you write about the studio.", "all": "Download everything", "ask": "For interviews and questions",
+    "sheet": "Fact sheet", "facts": [["Studio", "Bengin Studios"], ["Founded", "2023"], ["Ownership", "Independent"], ["Platforms", "PC and iOS"], ["In production", "One title, not announced yet"], ["Website", "benginstudios.com"], ["Press", "press@benginstudios.com"], ["Handle", "@benginstudios"]],
+    "about": "About the studio", "short": "Bengin Studios is an independent game studio founded in 2023. It builds living worlds for PC and iOS. Its first title is in production.", "long": "Bengin Studios is an independent game studio founded in 2023. It builds living worlds: places with their own weather, their own rules and their own inhabitants, made to be felt in the hands before they are understood. The studio works on one world at a time. Its first title is in production for PC and iOS and has not been announced yet. Bengin Studios makes its games without loot boxes, without bought strength and without energy timers.",
+    "inOne": "In one breath", "inFull": "In full", "copy": "Copy", "copied": "Copied",
+    "logos": "Logo", "logoText": "The emblem is a B cleft by a shaft of light. The same shaft returns as the I in the name. Please leave it whole: do not stretch, outline or recolour it, and keep a margin of one shaft around it.", "names": { "line": "Horizontal", "stack": "Stacked", "crest": "Vertical", "mark": "Emblem" },
+    "colours": "Colours", "colourNames": ["Ink", "Paper", "Signal"], "type": "Typeface: Archivo, by Omnibus-Type (SIL Open Font License).",
+    "stills": "Pictures", "stillsText": "Studio artwork, not game footage. 2752 × 1536 pixels.", "stillNames": ["Cleft", "Eye", "Weather", "Shoal", "Giant"],
+    "film": "Logo film", "filmText": "The opening that stands before our games: 6 seconds, 2560 × 1440, 60 frames a second.", "filmGet": "Download the film", "get": "Download"
+  },
+  "privacy": {
+    "title": "Privacy | Bengin Studios", "description": "What this website does with data: next to nothing.", "h1": "Privacy", "date": "Last updated: December 2026",
+    "parts": [["The short version", "This website sets no cookies, uses no analytics and loads nothing from other companies. We do not know who you are, and we do not try to find out."], ["What the browser keeps", "While the tab is open, your browser remembers that the opening of the home page has already played, so that you do not see it twice. That note stays on your device and disappears when you close the tab."], ["What the host sees", "The site is delivered by Vercel. As with every website, its servers receive your IP address, the page you asked for and the kind of browser you use, in order to send the page and to keep the service safe."], ["When you write to us", "If you send us an e-mail, we use your address and your message to answer you, and for nothing else. Ask us at any time to delete the exchange."], ["Contact", "hello@benginstudios.com"]]
+  },
+  "lost": { "title": "Page not found | Bengin Studios", "h1": ["Nothing", "down here."], "text": "This page does not exist, or it has sunk.", "back": "Back to the surface" },
+  "filmPage": { "title": "Logo film | Bengin Studios", "description": "The opening that stands before the games of Bengin Studios.", "again": "Play again", "sound": "Play with sound", "mute": "Turn the sound off" }
+}
